@@ -1,13 +1,13 @@
 :root {
-  --ink: #15354b;
-  --muted: #5e7890;
-  --sky: #c5e6e5;
-  --sky-deep: #8ccbc8;
-  --paper: #e9f2ef;
+  --ink: #173a35;
+  --muted: #5b746d;
+  --sky: #dcefe5;
+  --sky-deep: #9bd4bb;
+  --paper: #f7f6f0;
   --white: #ffffff;
-  --coral: #159b9d;
-  --yellow: #f0d78a;
-  --line: rgba(21, 53, 75, 0.14);
+  --coral: #e46b4f;
+  --yellow: #f4d477;
+  --line: rgba(23, 58, 53, 0.15);
   --serif: "Fraunces", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
 }
@@ -125,3 +125,29 @@ h1 em, h2 em { color: var(--coral); font-style: italic; font-weight: 600; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; }.reveal { opacity: 1; transform: none; transition: none; }.project-image, .button, .portrait-wrap img, .art-note, .loader-mark, .loader-label, .loader-name, .loader-progress i, .status-dot { transition: none; animation: none; }.page-loader { transition: none; } }
 @media (max-width: 800px) { .scroll-cue { margin-top: 38px; } }
 @media (prefers-reduced-motion: reduce) { .scroll-progress i, .portrait-wrap::after, .experience-item, .experience-item::before, .scroll-cue-line { transition: none; animation: none; } }
+
+body::before { opacity: .2; background-size: 52px 52px; }
+.brand-mark { border-radius: 9px; }
+.hero-art { border-radius: 190px 190px 12px 12px; background: radial-gradient(ellipse at 50% 70%, #b8e4d1 0, var(--sky) 68%); }
+.hero-art::after { border-radius: 190px 190px 12px 12px; }
+.button-dark { border-radius: 999px; }
+.button-dark:hover, .button-dark:focus-visible { background: var(--coral); }
+.trust-bar { padding-block: 24px; }
+.logo-row span { padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.48); font-size: .78em; letter-spacing: .01em; }
+.project-image { border-radius: 12px; }
+.project-image-blue { background: linear-gradient(145deg, #a9d8e6, #d0e9df); }
+.project-image-lilac { background: linear-gradient(145deg, #d8d8f0, #c8e8e4); }
+.project-image-yellow { background: linear-gradient(145deg, #f3d982, #f4e8bd); }
+.project-image-green { background: linear-gradient(145deg, #b9ddc9, #e1edce); }
+.dashboard-mock { border-radius: 8px; }
+.phone-mock { border-radius: 27px; }
+.ticket-mock { border-radius: 5px; }
+.about-section { border-radius: 18px; }
+.contact-section { background: linear-gradient(135deg, #e46b4f, #ef8867); }
+.contact-email, .contact-design { transition: transform .25s ease, opacity .25s ease; }
+.contact-email:hover, .contact-design:hover { transform: translateY(-3px); opacity: .82; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline-offset: 4px; }
+@media (max-width: 800px) {
+  .hero-art, .hero-art::after { border-radius: 150px 150px 12px 12px; }
+  .logo-row span { font-size: 11px; }
+}
